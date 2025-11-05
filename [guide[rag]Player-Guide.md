@@ -10,8 +10,15 @@
 - [Introduction](#introduction)
   - [What is this Guide for?](#what-is-this-guide-for)
   - [Ultima Adventures at a Glance](#ultima-adventures-at-a-glance)
+- [Player Commands & Controls](#player-commands--controls)
+  - [Essential Player Commands](#essential-player-commands)
+  - [NPC Speech Keywords](#npc-speech-keywords)
+  - [Pet Commands](#pet-commands)
+  - [Boat Navigation Commands](#boat-navigation-commands)
+  - [House Commands](#house-commands)
 - [Getting Started](#getting-started)
   - [Recommended Game Settings](#recommended-game-settings)
+  - [Player Commands Reference](#player-commands-reference)
   - [Building Your Character](#building-your-character)
   - [Immediate Steps for All Characters](#immediate-steps-for-all-characters)
 - [Character Builds](#character-builds)
@@ -23,6 +30,7 @@
 - [Essential Skills & Items](#essential-skills--items)
   - [Skills Everybody Needs](#skills-everybody-needs)
   - [Items Everybody Needs](#items-everybody-needs)
+  - [NPC Interaction & Speech Keywords](#npc-interaction--speech-keywords)
 - [Gameplay Systems](#gameplay-systems)
   - [Stat Gains](#stat-gains)
   - [Making Money](#making-money)
@@ -31,6 +39,19 @@
   - [Notable Changes from Standard UO](#notable-changes-from-standard-uo)
   - [Universal Next Steps](#universal-next-steps)
   - [Potential Long-Term Goals](#potential-long-term-goals)
+- [Quick Reference](#quick-reference)
+  - [Essential Commands Cheat Sheet](#essential-commands-cheat-sheet)
+  - [Recommended Macros](#recommended-macros)
+  - [Critical Early Game Items](#critical-early-game-items)
+  - [Stat Gain Schedule](#stat-gain-schedule)
+  - [Pet Slot Calculation](#pet-slot-calculation)
+  - [Death Loss Prevention](#death-loss-prevention)
+  - [Essential Vendor Locations](#essential-vendor-locations)
+  - [Skill Training Costs](#skill-training-costs)
+  - [Dungeon Difficulty Guide](#dungeon-difficulty-guide)
+  - [Karma Reference](#karma-reference)
+  - [House Ownership](#house-ownership)
+  - [Special Systems Quick Access](#special-systems-quick-access)
 - [Resources](#resources)
   - [Weblinks](#weblinks)
   - [Community](#community)
@@ -84,6 +105,175 @@ This guide aims to help new players get fully immersed in and adventuring around
 - **Pet slots**: Start at 2 by default, can go much higher than 5
 - **Hunger/Thirst system**: You need to eat and drink to avoid stamina and health loss
 - **Edited gain systems**: Skills designed to be fun to level without macroing
+
+---
+
+## Player Commands & Controls
+
+### Essential Player Commands
+
+These are commands available to all players. Commands are typed in the chat and usually start with a bracket `[` for system commands or are spoken for NPC interaction.
+
+#### System Commands
+
+| Command | Usage | Description |
+|---------|-------|-------------|
+| `Help` | `[Help` | Opens the help menu showing all available commands |
+| `HelpInfo` | `[HelpInfo [command]` | Displays detailed information about a specific command, or shows a gump with all commands when no argument is provided |
+| `Time` | `[Time` | Returns the server's local time |
+| `Where` | `[Where` | Tells you your coordinates, region name, and current facet |
+| `Stuck` | `[Stuck` | Opens a menu of towns for teleporting when physically unable to move |
+| `Ratings` | `[Ratings` | Views the Balance leaderboard (Avatar rankings for Order/Chaos) - only available if pledged to good or evil |
+
+> 💡 **Tip:** Type `[HelpInfo` without arguments to see a comprehensive gump menu with all available commands organized by category.
+
+### NPC Speech Keywords
+
+The game uses an advanced speech recognition system. NPCs respond to keywords and phrases you say near them. You don't need perfect syntax - keywords work even in sentences!
+
+#### Greeting & Basic Interaction
+
+Use these to start conversations with NPCs:
+
+- **Greetings:** `hi`, `hello`, `hail`, `greetings`, `hey`, `yo`
+- **Job/Info:** `job`, `occupation`, `profession`, `what do you do`
+- **Farewell:** `bye`, `farewell`, `see ya`
+- **General Questions:** `how are you`, `how art thou`, `are you well`, `art thou well`
+
+#### Vendor Keywords
+
+**Buying & Selling:**
+- `vendor buy` or `buy` - Opens buy menu
+- `vendor sell` or `sell` - Opens sell menu  
+- `vendor browse`, `vendor look`, `vendor view` - Browse vendor's goods
+- `vendor collect`, `vendor get`, `vendor gold` - Collect gold from your vendor
+- `vendor info`, `vendor status` - Check vendor status
+- `vendor dismiss`, `vendor replace` - Dismiss a vendor
+- `vendor cycle` - Cycle through vendor options
+
+**Special Vendor Interactions:**
+- `total` or `credits` - Check your BOD credits with guild vendors (Blacksmith/Tailor guilds)
+- `claim [number]`, `cash in [number]`, `redeem [number]` - Claim BOD credits from guild vendors
+- `[vendor name] explain` or `vendor explain` - Get detailed information about what a vendor does
+
+> 💡 **Pro Tip:** Create a macro that says `Vendor Buy Bank Guards!` - this is the most efficient way to interact with towns (vendor buy opens shops, bank accesses your bank, guards calls for help if needed).
+
+#### Guild & Service Keywords
+
+- **Banking:** `bank` - Opens your bank box
+- **Stabling:** `stable` - Opens animal stabling menu
+- **Claiming:** `claim` - Claim stabled pets
+- **Guild:** `guild`, `guilds`, `join`, `member` - Guild-related interactions
+- **Quit Guild:** `quit`, `resign`, `i resign from my guild`
+
+#### Training Keywords
+
+Say `train [skill name]` to any appropriate NPC trainer. Examples:
+- `train magery`, `train magic`, `train wizard`
+- `train blacksmith`, `train smithing`
+- `train taming`, `train animal`
+- `train healing`, `train first aid`
+- `train swords`, `train fencing`, `train maces`
+- `train archery`, `train shooting`
+
+> 📝 **Note:** Most skills can be trained to 30.0 for gold. The trainer must teach that skill (check their job).
+
+#### Location Keywords
+
+Ask NPCs for directions using `where is the [location]`:
+
+**Towns:**
+- `where is britain`, `where is yew`, `where is trinsic`
+- `where is vesper`, `where is moonglow`, `where is minoc`
+- `where is jhelom`, `where is magincia`, `where is skara`
+
+**Services:**
+- `where is the bank`, `where is the smith`, `where is the stable`
+- `where is the inn`, `where is the tavern`, `where is the healer`
+- `where is the mage`, `where is the tailor`, `where is the carpenter`
+- `where is the tinker`, `where is the alchemist`
+- `where is the weaponsmith`, `where is the armorer`
+
+**Dungeons & Landmarks:**
+- `covetous`, `deceit`, `despise`, `destard`, `hythloth`, `shame`, `wrong`
+- `where is the shrine`, `where is the cemetery`
+
+### Pet Commands
+
+Control your pets and followers with these voice commands:
+
+#### Single Pet Commands
+Target a specific pet and say:
+- `come` - Come to you
+- `follow` - Follow you
+- `follow me` - Follow you
+- `guard` - Guard you
+- `guard me` - Guard you  
+- `kill` or `attack` - Attack your target
+- `stop` - Stop current action
+- `stay` - Stay in current location
+- `drop` - Drop what they're carrying
+- `friend` - Make another mobile a friend
+- `transfer` - Transfer pet to another player
+- `release` - Release the pet
+
+#### All Pets Commands
+Control all your pets at once:
+- `all come` - All pets come to you
+- `all follow` - All pets follow you
+- `all follow me` - All pets follow you
+- `all guard` - All pets guard you
+- `all guard me` - All pets guard you
+- `all kill` or `all attack` - All pets attack your target
+- `all stop` - All pets stop
+- `all stay` - All pets stay in place
+
+> ⚠️ **Important:** Create macros for `all guard`, `all kill`, `all follow me`, and `all stay` - these are essential for effective pet control!
+
+### Boat Navigation Commands
+
+When on a boat, speak these commands to control navigation:
+
+**Movement:**
+- `forward` - Move forward
+- `back`, `backward`, `backwards` - Move backward
+- `left`, `drift left` - Drift left
+- `right`, `drift right` - Drift right
+- `port` - Turn to port (left)
+- `starboard` - Turn to starboard (right)
+- `stop` - Stop the boat
+
+**Speed Control:**
+- `slow forward`, `slow back`, `slow left`, `slow right` - Slow movement
+- `forward one`, `back one`, `left one`, `right one` - Move one tile
+
+**Turning:**
+- `turn left`, `turn right` - Turn the boat
+- `turn around`, `come about` - Turn 180 degrees
+
+**Sailing:**
+- `unfurl sail` - Raise sails
+- `furl sail` - Lower sails
+- `drop anchor`, `lower anchor` - Drop anchor
+- `raise anchor`, `hoist anchor`, `lift anchor` - Raise anchor
+
+**Navigation:**
+- `start` - Start navigation
+- `continue` - Continue navigation
+- `nav` - Navigation options
+- `goto [location]` - Navigate to location
+- `single` - Single navigation command
+
+### House Commands
+
+When in your house, you can use these speech commands:
+
+- `i wish to lock this down` - Lock down an item
+- `i wish to release this` - Release a locked down item
+- `i wish to secure this` - Secure a container
+- `i wish to unsecure this` - Unsecure a container
+- `i wish to place a strongbox` - Place a strongbox
+- `i wish to place a trash barrel` - Place a trash barrel
 
 ---
 
@@ -145,6 +335,67 @@ Create macro buttons that say each of the following:
 **Immersion Breaking:**
 - ✅ Enable Circle of transparency
 - ✅ Trees to stumps
+
+---
+
+## Player Commands Reference
+
+Adventures includes many helpful player commands to enhance your gameplay experience. All commands are activated in the chat window.
+
+### Emote Commands
+
+Use `[emote` or `[e` to access the emote system with sound effects and animations:
+
+**Social Emotes:**
+- `[e ah`, `[e ahha`, `[e applaud`, `[e bow`, `[e kiss`, `[e laugh`
+- `[e hey`, `[e no`, `[e oh`, `[e oooh`, `[e oops`, `[e yea`, `[e yell`
+
+**Physical Reactions:**
+- `[e blownose`, `[e burp`, `[e clearthroat`, `[e cough`, `[e bscough`
+- `[e cry`, `[e faint`, `[e gasp`, `[e giggle`, `[e groan`, `[e growl`
+- `[e hiccup`, `[e huh`, `[e scream`, `[e shush`, `[e sigh`
+- `[e sneeze`, `[e sniff`, `[e snore`, `[e yawn`
+
+**Actions:**
+- `[e fart`, `[e puke`, `[e punch`, `[e slap`, `[e spit`
+- `[e stickouttongue`, `[e tapfoot`, `[e wistle`, `[e woohoo`
+
+> 💡 **Tip:** Type `[emote` with no parameter to see a full emote menu, or use `[e` for a compact version!
+
+### Utility Commands
+
+**Essential Commands:**
+- `[help` - Opens the help menu with game information
+- `[stuck` - Teleports you to a safe location if trapped
+- `[save` - Manually saves your character (if enabled by server)
+
+**Interface Commands:**
+- `[skillmenu` - Opens your skills interface
+- `[spellbar` - Manage spell hotbars for quick casting
+- `[quickbar` - Opens quick access toolbar
+- `[wealthbar` - Display your gold count
+- `[reagent` - Shows reagent counter
+
+**Social Commands:**
+- `[afk` - Mark yourself as Away From Keyboard
+- `[party` - Opens party management interface
+
+**Music & Entertainment:**
+- `[music` - Opens music player
+- `[playlist` - Manage your music playlist
+- `[playbarbaric` - Play barbaric-style music
+- `[playevil` - Play dark/evil-style music
+- `[playoriental` - Play oriental-style music
+
+**Utility Features:**
+- `[autosheathe` - Toggle automatic weapon sheathing
+- `[bandself` - Quick self-bandaging command
+- `[loot` - Enhanced looting interface
+- `[corpse` - Search corpses more efficiently
+- `[moon` - Search for moongate destinations
+- `[spellhue` - Customize your spell effect colors
+
+> 💡 **Pro Tip:** Set up macros for commonly used commands to save time!
 
 ---
 
@@ -279,6 +530,140 @@ Since you have an unlimited skill cap, there's no reason not to take advantage o
 - **Leather boots, Robe and Cloak** - Resist from slots you don't normally wear armor in (CHEAP)
 - **Monocle** - Using on bookcases in dungeons yields story books, lore, free scrolls, and gains for inscription (FREE EXTRA LOOT)
 - **Gardening scissors** - Gain cooking and stay nourished from wildlife (FREE STUFF)
+
+---
+
+## NPC Interaction & Speech Keywords
+
+NPCs in Adventures respond to specific keywords, making interaction more immersive and rewarding. Learning these keywords will help you navigate the world more efficiently.
+
+### Vendor Interaction
+
+**Buying & Selling:**
+- `vendor buy` or `vendor purchase` - Opens buy interface
+- `vendor browse`, `vendor look`, `vendor view` - Browse inventory
+- `vendor sell` - Opens sell interface
+- `buy` - Quick purchase
+- `sell` - Quick sell
+
+**Vendor Management:**
+- `vendor collect`, `vendor get`, `vendor gold` - Collect gold from your vendor
+- `vendor info`, `vendor status` - Check vendor status
+- `vendor dismiss`, `vendor replace` - Dismiss/replace vendor
+- `vendor cycle` - Cycle vendor inventory
+
+### Training & Skills
+
+To train a skill with an NPC trainer, use `*train [skillname]*`:
+
+**Examples:**
+- `train blacksmith`, `train smithing` - Blacksmithing
+- `train magery`, `train magic`, `train wizard` - Magery
+- `train taming`, `train tame` - Animal Taming
+- `train healing`, `train heal`, `train first aid` - Healing
+- `train hiding`, `train hide` - Hiding
+- `train stealing`, `train steal` - Stealing
+- `train archery`, `train archer`, `train shooting` - Archery
+- `train swords`, `train swordsman` - Swordsmanship
+- `train mining`, `train mine` - Mining
+- `train lumberjacking`, `train lumberjack` - Lumberjacking
+
+> 💡 **Tip:** Most skills have multiple keyword variations - try different phrasings if one doesn't work!
+
+### Pet Commands
+
+**Basic Commands:**
+- `all follow me` - All pets follow you
+- `all follow` - All pets follow targeted creature
+- `all guard me` - All pets guard you
+- `all guard` - All pets guard area
+- `all kill` - All pets attack target
+- `all attack` - Same as kill
+- `all stop` - All pets stop current action
+- `all stay` - All pets stay in place
+- `all come` - All pets come to you
+
+**Individual Pet Commands:**
+- `[petname] follow me` - Single pet follows you
+- `[petname] guard me` - Single pet guards you
+- `[petname] kill` - Single pet attacks
+- `[petname] stay` - Single pet stays
+- `[petname] stop` - Single pet stops
+
+**Pet Management:**
+- `release` - Release pet to wild
+- `transfer` - Transfer pet to another player
+
+### Social Keywords
+
+**Greetings:**
+- `hello`, `hi`, `greetings`, `hail`, `hey`, `yo` - Greet NPCs
+
+**Farewells:**
+- `bye`, `farewell`, `see ya`, `ciao` - Say goodbye
+
+**Thanks:**
+- `thanks`, `thank you`, `thank thee`, `appreciate` - Express gratitude
+
+**Questions:**
+- `job`, `occupation`, `profession`, `what do you do` - Ask about NPC's job
+- `where am I`, `lost` - Get location help
+- `where is the [location]` - Ask for directions
+- `what is your name`, `who are you` - Ask NPC's name
+
+### Location Inquiries
+
+Use `where is the [place]` to get directions:
+
+**Vendors & Services:**
+- `where is the bank`, `where is the smith`, `where is the mage`
+- `where is the inn`, `where is the tavern`, `where is the pub`
+- `where is the stable`, `where is the healer`, `where is the alchemist`
+- `where is the tailor`, `where is the tinker`, `where is the carpenter`
+- `where is the baker`, `where is the butcher`, `where is the fisherman`
+
+**Facilities:**
+- `where is the library`, `where is the castle`, `where is the temple`
+- `where is the dock`, `where is the farm`, `where is the mill`
+- `where is the cemetery`, `where is the jail`
+
+### Guild & Service Keywords
+
+**Banking:**
+- `bank` - Access bank
+- `balance`, `statement` - Check balance
+- `withdraw` - Withdraw gold
+- `check` - Convert gold to check
+
+**Guilds:**
+- `guild`, `guilds` - Ask about guilds
+- `join`, `member` - Join a guild
+- `quit`, `resign` - Leave guild
+
+**Other Services:**
+- `stable` - Access animal stabling
+- `claim` - Claim stabled pets
+- `guard`, `guards` - Call town guards (in emergencies!)
+- `quest` - Ask about quests
+- `job` - Ask about work/tasks
+
+### Advanced NPC Interaction
+
+**Lore & Information:**
+- Talk to NPCs about `troubles`, `concerns`, `weather`, `news`
+- Ask about `britannian`, `lord british`, `ruler`, `king`
+- Inquire about `virtue`, `virtues`, `shrines`, `avatar`
+- Discuss `moongates`, `gold`, `treasure`, `adventure`
+
+**Profession-Specific:**
+- Ask smiths about `weapons`, `armor`, `forge`, `steel`
+- Ask mages about `magic`, `spells`, `reagents`, `scrolls`
+- Ask healers about `heal`, `cure`, `poison`, `aid`
+- Ask tamers about `animals`, `taming`, `training`, `pets`
+
+> ⚠️ **Important:** NPCs remember conversations! Some may become friendly or hostile based on your interactions.
+
+> 💡 **Tip:** Many secrets and quests are discovered through NPC conversations. Take time to chat with NPCs you meet!
 
 ---
 
@@ -627,11 +1012,104 @@ In case you die and are unable to recover your stuff:
 
 ### Join a Guild
 
-- Many NPC skill/profession-specific guilds in Adventures
-- Cheaper to join early (doubles in cost if you change from one to another)
-- Some have fantastic advantages (crafting guilds give access to special tools)
-- All give you a ring with a large skill boost for relevant skills
-- Examples: Druids gives taming, Healers gives healing, etc.
+NPC guilds in Adventures provide powerful benefits and are essential for character progression.
+
+**Guild System Basics:**
+- **Initial cost**: 2,000gp for your first guild
+- **Changing guilds**: Doubles the cost (4,000gp for second guild, 8,000gp for third, etc.)
+- **Tip**: Choose carefully and join early to save gold!
+- **All guilds provide**: A ring with significant skill boosts for relevant skills
+- **Craft guilds**: Give access to special tools and increased success rates
+
+**Available Guilds:**
+
+*Combat Guilds:*
+- **Warriors Guild** - Boosts tactics and weapon skills
+- **Rangers Guild** - Boosts archery and tracking
+- **Archers Guild** - Specialized archery bonuses
+
+*Magic Guilds:*
+- **Mages Guild** - Boosts magery and evaluate intelligence
+- **Necromancers Guild** - Boosts necromancy and spirit speak
+- **Druids Guild** - Boosts animal taming and animal lore (essential for tamers!)
+
+*Healing & Support:*
+- **Healers Guild** - Boosts healing and anatomy
+
+*Crafting Guilds:*
+- **Blacksmiths Guild** - Boosts blacksmithing, better exceptional chance, access to GM tools
+- **Tailors Guild** - Boosts tailoring, better exceptional chance, access to GM tools
+- **Carpenters Guild** - Boosts carpentry and woodworking
+- **Tinkerers Guild** - Boosts tinkering
+- **Alchemists Guild** - Boosts alchemy
+
+*Resource & Trade Guilds:*
+- **Miners Guild** - Boosts mining
+- **Merchants Guild** - Trade bonuses
+- **Fishermens Guild** - Boosts fishing
+
+*Specialty Guilds:*
+- **Bards Guild** - Boosts all bard skills (musicianship, peacemaking, provocation, discordance)
+- **Thieves Guild** - Boosts stealing, snooping, hiding, stealth (requires -500 karma to join)
+- **Assassins Guild** - Combat and stealth bonuses for evil characters
+- **Cartographers Guild** - Boosts cartography
+- **Librarians Guild** - Boosts inscription and lore skills
+- **Culinarians Guild** - Boosts cooking
+
+**Guild Benefits:**
+
+1. **Skill Bonus Ring**: Worn ring provides +10 to +15 to relevant skills
+2. **Better Vendor Prices**: Guild members get discounts from guild-affiliated vendors
+3. **Special Tools** (Craft Guilds): Access to GM tools for enhancing items with gold
+4. **Higher Success Rates** (Craft Guilds): Increased chance of exceptional items
+5. **Exclusive Quests**: Some guilds offer special quests and rewards
+6. **Social Recognition**: NPCs react differently to guild members
+
+**Which Guild to Choose First:**
+
+- **Tamers**: Druids Guild (ESSENTIAL - +15 to taming and lore makes huge difference)
+- **Crafters**: Your primary craft guild (access to GM tools is game-changing)
+- **Bards**: Bards Guild (boosts all four bard skills)
+- **Combat**: Warriors or Rangers depending on your style
+- **Mages**: Mages Guild or Necromancers Guild
+
+> ⚠️ **Important**: The Thieves Guild requires -500 karma to join and enables player theft!
+
+> 💡 **Pro Tip**: Join your primary guild early, then plan future guilds carefully as costs double each time!
+
+#### Guild Interactions & BOD Credits
+
+**Crafting Guilds (Blacksmith & Tailor):**
+
+These guilds have a special credit system tied to Bulk Order Deeds (BODs):
+
+**Checking Your Credits:**
+- Say `total` or `credits` to a guild vendor
+- They will tell you: "You have a total of X credits with the Guild."
+- Only works with Blacksmiths/Blacksmith Guildmasters and Tailors/Tailor Guildmasters
+
+**Claiming Credits:**
+- Say `claim [amount]`, `cash in [amount]`, or `redeem [amount]`
+- Example: `claim 100` will deduct 100 credits and give you the equivalent value
+- Credits are earned by completing Bulk Order Deeds (BODs)
+- Credits can be exchanged for rewards, special items, and upgrades
+
+**How BODs Work:**
+1. Vendors give you BODs when you buy items from them (random chance)
+2. Complete the BOD by filling it with requested items
+3. Return completed BOD to any vendor of that type
+4. Receive rewards: credits, special deeds, runic tools, clothing bless deeds, etc.
+5. Credits accumulate on your character permanently
+
+**BOD Rewards Include:**
+- Runic hammers (smithing) - Create magical weapons and armor
+- Runic sewing kits (tailoring) - Create magical leather armor and clothing
+- Clothing bless deeds - Make any item blessed (keeps on death)
+- Powder of Fortifying - Increase item durability
+- Special crafting materials
+- Guild-specific tools and bonuses
+
+> 💡 **Pro Tip:** Save colored ore and special leather for BODs. Don't sell them to vendors - they're far more valuable for completing BOD requirements!
 
 ### Buy Remaining Skills Worth Buying
 
@@ -695,6 +1173,40 @@ Nearly all skills are worth having in some capacity. Here are additional recomme
 - **Check global balance:** Inside the bank, colored pillar stands in the middle (red = evil, green = good)
 - Double-click to check your personal score and who the champion of good or evil is
 - **Champion benefits:** Can recall at will without fear of loss, has no death penalties
+
+#### Balance System Details
+
+**Checking Rankings:**
+- Type `[Ratings` command (only available if pledged)
+- Opens the Avatar Leaderboard showing top players
+- Displays either Order (good) or Chaos (evil) rankings based on your pledge
+- Shows champion status and top 13 players by Balance points
+
+**Balance Shards:**
+- Special items dropped by certain creatures
+- Can only be used by pledged characters
+- Creates a portal based on your alignment:
+  - **Good Portal** (BalanceStatus > 0) - Created for Order pledged
+  - **Evil Portal** (BalanceStatus < 0) - Created for Chaos pledged
+- Cannot be placed in cities, safe zones, or easy dungeons
+- Provides strategic advantages in dangerous areas
+
+**Earning Balance Points:**
+- Complete quests and objectives aligned with your pledge
+- Defeat enemies of the opposite alignment
+- Participate in facet-specific activities
+- Points contribute to global Balance and your personal ranking
+
+**Global Balance Effects:**
+- The pillar in banks shows current world balance (red/evil vs green/good)
+- Global balance affects:
+  - Monster spawn difficulty
+  - Vendor prices in certain areas
+  - Death penalties severity
+  - Champion spawn availability
+  - Special event triggers
+
+> 💡 **Tip:** Champion status is highly competitive but offers significant benefits. Check the leaderboard regularly with `[Ratings` to see your progress!
 
 ---
 
@@ -836,10 +1348,31 @@ Nearly all skills are worth having in some capacity. Here are additional recomme
 - Reduces the rate you need to eat and drink
 - Can let you **insta-teleport** to a special tent area (safe spot with vendors and bank)
 - Tent area is **SHARED** - can be used to meet other players for exchanges
-- When you hit **90**, you can use this in dungeons as a kind of pause button or to safely log out
 - Don't rush learning the skill though—it's the best way to gain all of the stats
 - Just slowly learn a bit as you climb the stats ladder **EVERY 15 minutes**
 - It won't take long—it levels FAST
+
+**Camping Skill Breakpoints:**
+
+- **Below 66 skill**: Can only use tents in safe outdoor areas (villages, roads)
+- **66-89 skill**: Can use tents in all outdoor areas including dangerous wilderness
+  - Unlocks upgraded tent area with better vendors
+- **90+ skill**: Can use tents in DUNGEONS as a pause button or safe logout spot
+  - Creates a private dungeon room teleporter
+  - Absolutely game-changing for dungeon exploration
+  - Essentially gives you a portable safe room anywhere
+
+**Tent System Details:**
+
+- Tents have **limited charges** (uses) before wearing out
+- Each use provides camping skill gains
+- Tent locations include:
+  - **Basic Tent Area** (0-65 skill): Small safe area with basic vendors
+  - **Upgraded Tent Area** (66+ skill): Larger area with more vendors and banking
+  - **Dungeon Room** (90+ skill): Private safe room in dungeons, shared meeting spot
+- The tent areas are on a shared map—you might see other players there!
+- Great for trading with other players in a neutral, safe location
+- Double-click tent or have it in backpack to use when you have sufficient skill
 
 **Forensic Evaluation:**
 - When leveled, increases the amount of hides and other skinning resources you can get
@@ -904,6 +1437,82 @@ Nearly all skills are worth having in some capacity. Here are additional recomme
 - **Take 3 slots**
 - When stabled **AT THE INN**, get converted to a pigeon-like item in your bag
 - The manual will guide you more on squire care
+
+**Squire Commands:**
+
+Squires respond to many voice commands, making them incredibly versatile:
+
+*Basic Commands:*
+- `stop`, `stay`, `follow`, `follow me`, `come`
+- `guard`, `guard me`, `attack`, `kill`
+- `restyle` - Change appearance
+
+*Equipment Management:*
+- `dress`, `undress` - Equip/unequip armor
+- `arm`, `unarm` - Equip/unequip weapons
+- `mount`, `dismount` - Handle mounts
+- `quiver` - Manage ammunition
+- `create set one/two/three` - Save equipment sets
+- `equip set one/two/three` - Load saved equipment sets
+
+*Utility Commands:*
+- `backpack` - Access squire's inventory
+- `stats` - View squire statistics
+- `skills` - Check squire skills
+- `grab`, `grab all` - Pick up items
+- `loot`, `loot all` - Loot corpses
+- `unload` - Unload carried items
+- `list` - List inventory
+
+*Combat Support:*
+- `heal` - Heal you or others
+- `throw` - Throw weapons/potions
+- `throw explosion` - Throw explosion potions
+- `poison` - Poison weapons
+- `weapon ability`, `weapon ability one/two` - Use weapon special moves
+
+*Chivalry Spells:*
+- `consecrate weapon`, `divine fury`, `dispel evil`
+- `enemy of one`, `holy light`, `noble sacrifice`
+- `cleanse by fire`, `close wounds`, `remove curse`
+
+*Bushido Abilities:*
+- `confidence`, `lightning strike`, `evasion`
+- `counter attack`, `momentum strike`, `honorable execution`
+
+*Necromancy Spells:*
+- `pain spike`, `poison strike`, `wraith form`
+- `curse weapon`, `wither`, `lich form`, `vampiric embrace`
+
+*Bard Skills:*
+- `play music`, `provoke`, `discord`, `make peace`
+
+*Other Skills:*
+- `steal` - Use stealing skill
+- `lockpick` - Pick locks
+- `hide` - Become hidden
+- `spirit speak` - Use spirit speak
+- `meditate` - Meditate for mana
+
+*Potion Management:*
+- `drink agility`, `drink strength`, `drink refresh`
+- `drink cure`, `drink poison`, `drink health`
+
+*Social:*
+- `be quiet` - Stop talking
+- `talk again` - Resume talking
+- `change my nickname` - Change what squire calls you
+- `change your nickname` - Change squire's nickname
+- `change title` - Change squire's title
+- `rename yourself` - Rename the squire
+
+*Advanced:*
+- `tithe` - Manage tithing points
+- `check tithing points` - View tithing
+- `set team` - Set team alignment
+- `switches` - Toggle various settings
+
+> 💡 **Pro Tip:** Squires can be trained in multiple skills and become incredibly powerful late-game companions. They're essentially a second character!
 
 ---
 
@@ -1105,11 +1714,14 @@ So now you are established, you've been around a bit, and maybe are looking towa
 - Most notably gives you access to a **monk's robe**—a customizable item that is EXCELLENT when you're a GM wrestler
 - **To become one:** Go to the monk vendor in Brit and buy the book, open it and **TURN THE PAGE**
 - Each spell requires you to go to a special place with a scroll and pen to get it
+- Focuses on martial arts enhancement and spiritual abilities
 
 #### Become a Jester
 
 - Custom spell system that gives you access to playing cards as thrown weapons and exploding balloons
 - Visit the jester in Brit castle to hear more about this fantastic fun way to kill things with jolly japes
+- Fun, chaotic playstyle with unique weapons and effects
+- Great for entertaining while deadly
 
 #### Become a Priest
 
@@ -1117,6 +1729,7 @@ So now you are established, you've been around a bit, and maybe are looking towa
 - Requires you to kill A LOT of vampires and to stake their corpses to get in
 - Each spell requires you to journey the lands to pay homage to the priests of the past
 - Gives new healing and restoration options largely
+- Holy magic focused on undead destruction and protection
 
 #### Collect the Bard Spells
 
@@ -1124,6 +1737,81 @@ So now you are established, you've been around a bit, and maybe are looking towa
 - Powered off of the bard skills
 - Has some truly excellent group buffs and spells that can't be found anywhere else
 - Some of the spells are very rare
+- Essential for support-oriented characters
+
+#### Master the Jedi Arts
+
+- Custom spell system based on psychic and force powers
+- Requires focus, meditation, and mental discipline
+- **10 Jedi Spells Available:**
+  - **Force Grip** - Telekinetically grip enemies
+  - **Mind's Eye** - See hidden and invisible
+  - **Mirage** - Create illusions
+  - **Throw Sabre** - Throw your weapon like a lightsaber
+  - **Celerity** - Enhanced speed and reflexes
+  - **Psychic Aura** - Mental protection
+  - **Deflection** - Deflect projectiles
+  - **Soothing Touch** - Heal through the force
+  - **Stasis Field** - Freeze enemies in place
+  - **Replicate** - Create duplicates
+- Requires special book and training
+- Light side force powers
+
+#### Embrace the Syth Path
+
+- Dark side equivalent to Jedi system
+- Similar power structure but with corrupted, evil variants
+- Focuses on domination, fear, and destruction
+- For evil-aligned characters only
+- Requires negative karma and specific training
+
+#### Learn Mystic Arts
+
+- Additional mysticism spell set
+- Combines elements of nature magic with arcane power
+- Bridges gap between druidic and traditional magic
+- Unique utility and combat spells
+
+#### Herbalist Magic
+
+- Nature-based spell system
+- Focuses on plant life, earth magic, and natural forces
+- Includes spells like:
+  - **Shield of Earth** - Earth-based protection
+  - Various plant growth and manipulation spells
+  - Nature's wrath abilities
+- Great for characters who want druid-like powers
+
+#### Death Magic (Expanded Necromancy)
+
+Beyond standard necromancy, Adventures offers 16 additional death magic spells:
+
+**Offensive Death Magic:**
+- **Spectre Shadow** - Summon shadow spectre
+- **Hell's Brand** - Mark enemies with hellfire
+- **Retched Air** - Poison cloud of death
+- **Wall of Spikes** - Create barrier of bone spikes
+- **Necro Poison** - Enhanced poison magic
+- **Hell's Gate** - Summon demons from the abyss
+- **Pain Spike** - Inflict excruciating pain
+
+**Utility Death Magic:**
+- **Mana Leech** - Drain mana from living
+- **Undead Cure Poison** - Cure poison on undead
+- **Graveyard Gateway** - Teleport via graveyards
+- **Undead Eyes** - See like the undead
+- **Necro Unlock** - Unlock via death magic
+- **Phantasm** - Create ghostly illusions
+
+**Transformation Death Magic:**
+- **Ghost Phase** - Phase through objects
+- **Ghostly Images** - Create ghost duplicates
+- **Vampire Gift** - Enhanced vampiric powers
+- **Blood Pact** - Create blood magic contracts
+
+> ⚠️ **Warning**: Using death magic tanks your karma quickly. Be prepared for consequences!
+
+> 💡 **Tip**: Mix and match spell systems! You're not limited to just one custom system.
 
 ### Adventure
 
@@ -1189,6 +1877,172 @@ So now you are established, you've been around a bit, and maybe are looking towa
 
 ---
 
+## Quick Reference
+
+### Essential Commands Cheat Sheet
+
+| Purpose | Command/Speech | Notes |
+|---------|---------------|-------|
+| **Help System** | `[Help` or `[HelpInfo` | View all commands |
+| **Check Location** | `[Where` | Shows coordinates, region, facet |
+| **Check Time** | `[Time` | Server local time |
+| **Get Unstuck** | `[Stuck` | Teleport to town |
+| **View Rankings** | `[Ratings` | Balance leaderboard (if pledged) |
+| **Open Bank** | Say `bank` near banker | Access your bank |
+| **Buy from Vendor** | `vendor buy` or just `buy` | Opens buy menu |
+| **Sell to Vendor** | `vendor sell` or just `sell` | Opens sell menu |
+| **Check BOD Credits** | `total` or `credits` | At guild vendor |
+| **Claim BOD Credits** | `claim [number]` | Redeem guild credits |
+| **Control All Pets** | `all guard`, `all follow me`, `all kill`, `all stop` | Essential pet macros |
+| **Stable Pet** | Say `stable` near stable master | Store your pet |
+| **Claim Pet** | Say `claim` near stable master | Retrieve your pet |
+| **Train Skills** | `train [skill name]` | At appropriate NPC |
+| **Ask Directions** | `where is the [location]` | NPCs give directions |
+| **Lock Down Item** | `i wish to lock this down` | In your house |
+
+### Recommended Macros
+
+Create these macros for maximum efficiency:
+
+1. **Town Interaction:** `Vendor Buy Bank Guards!`
+   - Opens shops, accesses bank, calls guards if needed
+
+2. **Pet Control:**
+   - `all guard`
+   - `all follow me`
+   - `all kill`
+   - `all stay`
+
+3. **Vendor Interaction:**
+   - `Sell`
+   - `Buy`
+
+### Critical Early Game Items
+
+Always carry these items when leaving town:
+
+- ✅ Bandages (healing)
+- ✅ Scissors (for making bandages)
+- ✅ Pestle and mortar (alchemy)
+- ✅ Glass bottles (for potions)
+- ✅ Mage book with essential spells
+- ✅ Reagents (bag of 50 each)
+- ✅ Dagger (for camping/kindling)
+- ✅ Lesser cure potions (10+)
+- ✅ Lesser heal potions (10+)
+- ✅ Food and water
+
+### Stat Gain Schedule
+
+Set a timer for every 15 minutes to gain stats:
+
+1. Equip dagger
+2. Double-click dagger
+3. Target a tree
+4. Collect kindling
+5. Double-click kindling repeatedly
+6. Stop after gaining 1 of each stat (STR, DEX, INT)
+7. Wait 15 minutes and repeat
+
+**Skills that grant stat gains:**
+- **STR:** Camping, Mining, Lumberjacking
+- **DEX:** Camping, Alchemy, Hiding
+- **INT:** Camping, Forensic Eval, Music
+
+### Pet Slot Calculation
+
+You start with **2 follower slots** and can gain more:
+
+- **+1 slot at INT:** 60, 80, 100, 120 (4 total)
+- **+1 slot at Herding:** 80, 100, 120 (3 total)
+- **+1 slot at Taming+Lore+Vet combined:** 80, 120 (2 total)
+- **+1 slot from deeds:** Rarely from animal broker sales (5 maximum)
+
+**Maximum possible:** 16 follower slots
+
+### Death Loss Prevention
+
+To minimize death loss:
+
+1. ✅ Get revived by another player (costs them Balance points)
+2. ✅ Recall/gate back to your corpse quickly
+3. ✅ Become Balance champion (no death penalties)
+4. ⚠️ Auto-rez increases loss (but first few are free)
+
+### Essential Vendor Locations
+
+| Vendor Type | What They Sell | Keywords |
+|-------------|---------------|----------|
+| **Provisioner** | Food, drinks, tools, backpacks | `vendor buy` |
+| **Mage** | Spells, reagents, books | `vendor buy`, look for "bag" |
+| **Blacksmith** | Weapons, armor, ore | `vendor buy` |
+| **Tailor** | Cloth, leather, scissors, sewing kits | `vendor buy` |
+| **Alchemist** | Potions, bottles, mortar & pestle | `vendor buy` |
+| **Stable Master** | Pet storage | `stable`, `claim` |
+| **Banker** | Bank access | `bank` |
+| **Animal Broker** | Buys tamed animals | Drag animal to them |
+
+### Skill Training Costs
+
+- **0 to 30:** Can buy from NPCs (varies by skill, ~200-2000gp)
+- **30+:** Must gain through use
+- **⚠️ Never buy Camping to 30** - gain it through stat gains instead
+- **Tip:** Join profession guilds early for skill boost rings
+
+### Dungeon Difficulty Guide
+
+| Difficulty | Death Loss | Skill Gain Bonus | Traps/Chests |
+|-----------|------------|------------------|--------------|
+| **Easy** | Minimal | 0% | No |
+| **Normal** | Moderate | 50% | Yes |
+| **Hard** | Significant | 100% | Yes |
+| **Very Hard** | Severe | 150% | Yes |
+| **Extreme** | Maximum | 200% | Yes |
+
+**Tip:** Skills level 50-200% faster in dungeons!
+
+### Karma Reference
+
+- **+10,000 to 0:** Good standing, guards protect you
+- **0 to -4,000:** Scallywag/Rascal status
+- **-4,000 or 3 murders:** EVIL - guards attack on sight
+- **⚠️ Murder counts take 40 hours in-game to decay (each)**
+
+**How to lose Karma:**
+- Begging
+- Necromancy
+- Stealing
+- Killing purple/blue NPCs
+- Looting corpses you didn't kill
+
+**How to gain Karma:**
+- Kill gray/orange/red monsters
+- Hand player bones to gravediggers
+- Complete good-aligned quests
+
+### House Ownership
+
+- **No limit on houses** (multi-house allowed)
+- **No decay** - items stay forever
+- **⚠️ Don't litter** - put spare items in bank noob chests
+- **Custom designs** encouraged
+- **Use house commands:** `i wish to lock this down`, etc.
+
+### Special Systems Quick Access
+
+| System | How to Access | Location/Method |
+|--------|---------------|-----------------|
+| **Camping Tent** | Use Camping at 90+ skill | Creates safe portable area |
+| **Spell Research** | Pay librarian 500gp | Start Archmage quest line |
+| **Legendary Items** | 20k gold + max fame | Hall of Legends |
+| **Sage Quests** | Pay sage 5-20k | Get artifact location rumor |
+| **Tribute Quests** | Find green-named NPCs | Turn in boss items + fame + gold |
+| **BOD System** | Buy from vendors | Random chance to receive BOD |
+| **Shoppees** | Buy from tradesmen | Passive crafting in your house |
+| **Study Books** | Buy from library | Offline skill training |
+
+---
+
 ## Resources
 
 ### Weblinks
@@ -1221,8 +2075,18 @@ Please join us on the social spaces to help bring this wonderful project to life
 
 ---
 
-**Last Updated:** 2025-01-XX  
-**Guide Version:** 2.0 (Improved Structure)
+**Last Updated:** 2025-11-05  
+**Guide Version:** 3.0 (Complete Commands & Systems Reference)
+
+**What's New in v3.0:**
+- ✅ Complete player commands reference
+- ✅ Comprehensive NPC speech keywords guide
+- ✅ Pet, boat, and house command documentation
+- ✅ Expanded guild system with BOD credit details
+- ✅ Enhanced Balance system mechanics
+- ✅ Quick Reference section with cheat sheets
+- ✅ Detailed vendor interaction guide
+- ✅ All player-accessible systems documented
 
 ---
 
